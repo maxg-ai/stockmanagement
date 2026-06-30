@@ -1,0 +1,122 @@
+{
+  "products": [
+    {
+      "name": "Frame Marquee 3x3 Bay",
+      "cat": "Frame Marquee",
+      "total": 40,
+      "no": "D-001"
+    },
+    {
+      "name": "Clearspan 15m Bay",
+      "cat": "Clearspan",
+      "total": 16,
+      "no": "D-002"
+    },
+    {
+      "name": "Flooring Panel 1x1m",
+      "cat": "Flooring",
+      "total": 1200,
+      "no": "D-003"
+    },
+    {
+      "name": "Banquet Chair",
+      "cat": "Furniture",
+      "total": 2000,
+      "no": "D-004"
+    },
+    {
+      "name": "Hard Wall Panel",
+      "cat": "Walling",
+      "total": 300,
+      "no": "D-005"
+    },
+    {
+      "name": "PVC Roof 3x3",
+      "cat": "Roofing",
+      "total": 45,
+      "no": "D-006"
+    },
+    {
+      "name": "Trestle Table 1.8m",
+      "cat": "Furniture",
+      "total": 250,
+      "no": "D-007"
+    },
+    {
+      "name": "Bollard Light",
+      "cat": "Lighting",
+      "total": 150,
+      "no": "D-008"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "J001",
+      "name": "Demo Job A",
+      "out": "2026-07-13",
+      "in": "2026-07-20",
+      "status": "Confirmed"
+    },
+    {
+      "id": "J002",
+      "name": "Demo Job B",
+      "out": "2026-07-17",
+      "in": "2026-07-24",
+      "status": "Confirmed"
+    }
+  ],
+  "lines": [
+    {
+      "job": "J001",
+      "name": "Flooring Panel 1x1m",
+      "qty": 700
+    },
+    {
+      "job": "J002",
+      "name": "Flooring Panel 1x1m",
+      "qty": 700
+    },
+    {
+      "job": "J001",
+      "name": "Banquet Chair",
+      "qty": 1200
+    },
+    {
+      "job": "J002",
+      "name": "Banquet Chair",
+      "qty": 1100
+    },
+    {
+      "job": "J001",
+      "name": "Clearspan 15m Bay",
+      "qty": 10
+    },
+    {
+      "job": "J002",
+      "name": "Clearspan 15m Bay",
+      "qty": 10
+    },
+    {
+      "job": "J001",
+      "name": "Frame Marquee 3x3 Bay",
+      "qty": 12
+    },
+    {
+      "job": "J002",
+      "name": "Hard Wall Panel",
+      "qty": 120
+    },
+    {
+      "job": "J001",
+      "name": "Trestle Table 1.8m",
+      "qty": 40
+    },
+    {
+      "job": "J002",
+      "name": "Bollard Light",
+      "qty": 30
+    }
+  ],
+  "asAt": "2026-07-18",
+  "calStart": "2026-07-13"
+}
